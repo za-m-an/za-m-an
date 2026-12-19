@@ -10,6 +10,7 @@
 <img src="https://img.shields.io/github/followers/za-m-an?style=for-the-badge&logo=github&color=00A9CF" alt="GitHub followers"/>
 <a href="https://www.linkedin.com/in/kamruzzamanchowdhury/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://www.thinkings.tech/"><img src="https://img.shields.io/badge/Team_Thinking-00A9CF?style=for-the-badge&logoColor=white" alt="Team Thinking"/></a>
+<a href="https://orcid.org/0009-0003-7012-4746"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/></a>
 
 </div>
 
